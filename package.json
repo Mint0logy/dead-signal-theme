@@ -1,0 +1,24 @@
+{
+  "name": "dead-signal-theme",
+  "displayName": "Dead Signal",
+  "description": "A near-black, low-contrast retro terminal theme for Visual Studio Code.",
+  "version": "0.1.0",
+  "publisher": "Mint0logy",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mint0logy/dead-signal-theme.git"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": ["Themes"],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Dead Signal",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dead-signal-color-theme.json"
+      }
+    ]
+  }
+}

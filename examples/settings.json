@@ -1,0 +1,12 @@
+{
+  "editor.fontFamily": "'Iosevka Term', Consolas, monospace",
+  "editor.fontSize": 15,
+  "editor.fontWeight": "400",
+  "editor.fontLigatures": false,
+  "editor.lineHeight": 23,
+
+  "terminal.integrated.fontFamily": "'Iosevka Term', Consolas, monospace",
+  "terminal.integrated.fontSize": 15,
+  "terminal.integrated.fontWeight": "normal",
+  "terminal.integrated.lineHeight": 1.15
+}
