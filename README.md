@@ -116,3 +116,16 @@ The theme is currently under active development. Colors, syntax rules, and inter
 
 This project is licensed under the MIT License.
 See [LICENSE](LICENSE) for details.
+
+## Releases
+
+### v0.1.0 — Initial Release
+
+The first installable version of Dead Signal.
+
+- Near-black, minimalist VS Code interface.
+- Mint and blue syntax highlighting.
+- Custom 16-color ANSI terminal palette.
+- JavaScript, TypeScript, and HTML highlighting.
+- Iosevka Term font recommendation.
+- Standalone VSIX installation support.
